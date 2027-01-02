@@ -1,6 +1,6 @@
-Version=1.10.3
-DownloadUrl=https://raw.githubusercontent.com/NabilDevTools/acc-dev-tools-updates/main/ACCDevNavis-1.10.3.zip
-Sha256=abd380db3bab1c759e6bdffb19e92a67dd593966c1f3018c880848f2f70ccace
-Notes=MEP scope leaves out fittings, take-offs and accessories on their own system (System Name). New Categories ticks in the dashboard. Make a new Weekly Report after this update.
+Version=1.10.4
+DownloadUrl=https://raw.githubusercontent.com/NabilDevTools/acc-dev-tools-updates/main/ACCDevNavis-1.10.4.zip
+Sha256=4b567639f383ee2ac04e7dfed8c4fb9ee554bcd438d7af2390d5f582f8603f59
+Notes=Dashboard: tick several floors; action list and PDF floor by floor with issue numbers, index page and answer boxes; web lists for the BIM team, one per floor and trade, with Save and Update answers; Team answers tab that checks the answers against the next report.
 Published=2027-01-02
-Signature=my8N/2CKOaK8vdbJttKDD6Dcmo37NbjeT0323mLf+QbDG7pcGzSq46DutVV4lmSbzKjU6jAQiBR6IL64MQbksQxDUpQvz624N8KG5gVYz35EutrTMIVOr0wyJFcUEc1SMXM8EZAVjc2DQrTktAoShWFk3EDpuk7bPXfWHwPnNn187/vbQdFTdRMIlrY4A/X72A+R//W699jTaHxT/JJRhrPs8WX9MEMpl5cVNxjo8Drvu4reaWf/WVF7qpwO6eW910fWl/rpOGn8GmEtXL5HVi00DXrFJ70oBP9SMyHzAhtXXPh0VDl1BmbARvC2O8/oaEy3yYIsEUYMoWa8zCQ34qBD8+cgEzQT0i8gEvmhkRh8OsFzOmD+/R2e4SR7MRgwjsDU3iIbVw1LEQeqp9nXu0xxnSLJ4ZrnjlzTDcKaGvT+vWCQkgFQQvUFioGXQpELQefMq9drqw4a+rfczEX8X4WvOjd1xjLq3Um5KA2D3ehllzN35EzokuabHbKACMvg
+Signature=kZEJoRqWfsyOTv+dB35f0Z50c/RfRweHA1/gUQyeBwDz8A0IXATb5XZxC24EHFHmzc2WMAyH4me2iAE7Xg9jyPMWMXPeT0i0E7spMH0VyI4vl749n4wGJs+U7ExXH18Bkj/xTNI1UPuhNSYEZqabaf6hyYfRFxYr125HHNPtZElxdn+qunj5MXIt0yn1U79vQzgbzGmoVJ/Oq85xAeh81GdOK5xrxnkHN1585SoJ85NK7QVQFdAOWpERWGoeecI2Uag+Gti4B12ZQ3IIjTBzXIUybTnILiGUH3Tz3Cz9HJu+VUR99WHKqf7uxfqtbdT7dGB83fmtP5hKBHbGf2zMP2pZ6zJcx/jx9Vk86wbFyYpHs+eks7mu4OYps9wF6YCurFa8G4tRokuX1kVKY9avJ+/ApVX5T5IK/l6kxapsP8nydCwQRxY3D+/mpryyqCiyHk2NpV2FPasZvUbRMA6TRpEizpOiCmgOFnySbRTCQ/4Jdn1syO5h1IvPruIGFwDt
